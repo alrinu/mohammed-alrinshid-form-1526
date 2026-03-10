@@ -1,0 +1,101 @@
+/* STYLING FOR CONTACT FORM */
+*{
+box-sizing:border-box;
+font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+font-size:1rem;
+background:#f2f2f2;
+padding:1rem;
+}
+
+main{
+max-width:50rem;
+margin:auto;
+}
+
+form{
+background:white;
+padding:2rem;
+border-radius:8px;
+}
+
+legend{
+font-size:2rem;
+margin-bottom:1rem;
+}
+
+label{
+display:block;
+margin-top:1rem;
+}
+
+input, textarea{
+width:100%;
+padding:0.7rem;
+margin-top:0.3rem;
+border:1px solid #ccc;
+border-radius:4px;
+}
+
+textarea{
+height:120px;
+}
+
+#submit-button{
+margin-top:1rem;
+background:#5c87d6;
+color:white;
+border:none;
+padding:0.8rem;
+cursor:pointer;
+width:150px;
+}
+
+/* MOBILE  */
+/* up to 25rem */
+.form-grid{
+display:grid;
+grid-template-columns:1fr;
+gap:1rem;
+}
+
+ /* TABLET  */
+/* 25rem to 40rem */
+
+@media (min-width:25rem){
+
+.form-grid{
+grid-template-columns:1fr 1fr;
+}
+
+.fullname{
+grid-column:1;
+}
+
+.email{
+grid-column:2;
+}
+
+.message{
+grid-column:1 / span 2;
+}
+
+.submit{
+grid-column:1 / span 2;
+}
+
+}
+
+/* DESKTOP  */
+/* 40rem to 50rem */
+
+@media (min-width:40rem){
+
+main{
+max-width:50rem;
+margin:auto;
+}
+
+}
